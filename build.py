@@ -221,4 +221,9 @@ tesekkur = '''<section class="page-head dots"><div class="wrap"><span class="lab
 <p style="margin-top:26px"><a class="btn solid" href="index.html">Ana sayfaya dön</a></p></div></section>'''
 (OUT / "tesekkurler.html").write_text(page("Teşekkürler", tesekkur, 0, band=False), encoding="utf-8")
 
+onay = '''<section class="page-head dots"><div class="wrap"><span class="label">Bülten</span><h1>Hoş geldin!</h1>
+<p>Aboneliğin onaylandı. Her cuma sabahı sinema dünyasından haberler ve sinema tarihinden bir hikâye kutunda olacak. İlk bülteni beklerken arşivden bir yazıyla başlamaya ne dersin?</p>
+<p style="margin-top:26px"><a class="btn solid" href="kategori/sinema-tarihi.html">Sinema tarihi yazıları</a></p></div></section>'''
+(OUT / "onaylandi.html").write_text(page("Abonelik onaylandı", onay, 0, band=False), encoding="utf-8")
+
 print(f"{len(posts)} yazı, {len(days)} tarihte bugün notu → {OUT}")
