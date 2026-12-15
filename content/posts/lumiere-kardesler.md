@@ -1,6 +1,6 @@
 ---
 title: Lumière Kardeşler Sinemayı mı İcat Etti?
-date: 2026-12-15
+date: 2024-04-17
 category: sinema-tarihi
 cover: lumiere-afis-1895.jpg
 cover_caption: Lumière Sinematografı'nın 1895 tarihli afişi (Henri Brispot)

@@ -1,6 +1,6 @@
 ---
 title: Daha Hiçbir Şey Duymadınız!
-date: 2026-12-15
+date: 2024-04-24
 category: sinema-tarihi
 cover: jazz-lyceum-1928.jpg
 cover_caption: Sidney'deki Lyceum Tiyatrosu, 1928 sonu; girişte Warner Bros. Vitaphone'lu sesli filmlerin yakında başlayacağı duyuruluyor (Fotoğraf: Sam Hood)

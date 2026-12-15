@@ -1,6 +1,6 @@
 ---
 title: Sinemada Mısır Yemeyi Ne Zaman Adet Edindik?
-date: 2026-12-15
+date: 2024-04-16
 category: sinema-tarihi
 cover: misir-cretors-wagon.jpg
 cover_caption: C. Cretors & Co.'nun seyyar mısır arabası

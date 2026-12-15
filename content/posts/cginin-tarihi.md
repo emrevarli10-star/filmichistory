@@ -1,6 +1,6 @@
 ---
 title: CGI'ın Tarihi
-date: 2026-12-15
+date: 2024-04-28
 category: sinema-tarihi
 cover: cgi-eniac.jpg
 cover_caption: ENIAC'ı programlayan Glen Beck ve Betty Snyder, Ballistic Research Laboratory (ABD Ordusu fotoğrafı)

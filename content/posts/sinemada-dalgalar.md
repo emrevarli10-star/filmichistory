@@ -1,6 +1,6 @@
 ---
 title: Sinemada Dalgalar
-date: 2026-12-15
+date: 2024-04-23
 category: sinema-tarihi
 cover: dalga-paris-1959.jpg
 cover_caption: Paris, Capucines Bulvarı, 1959 (Nationaal Archief)

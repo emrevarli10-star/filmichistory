@@ -1,6 +1,6 @@
 ---
 title: Filme Çekilen İlk Şey Bir At!
-date: 2026-12-15
+date: 2024-04-29
 category: sinema-tarihi
 cover: at-horse-in-motion.jpg
 cover_caption: Eadweard Muybridge, The Horse in Motion, 1878
