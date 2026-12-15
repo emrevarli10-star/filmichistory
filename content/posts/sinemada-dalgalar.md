@@ -1,5 +1,5 @@
 ---
-title: Sinemada Dalgalar
+title: Sinemada Dalgalar 1 - Fransa
 date: 2024-04-23
 category: sinema-tarihi
 cover: dalga-paris-1959.jpg
