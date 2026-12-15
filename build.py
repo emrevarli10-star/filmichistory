@@ -216,4 +216,9 @@ bulten = '''<section class="page-head dots"><div class="wrap"><span class="label
 <p>Haftanın sinema haberlerinden bir derleme ve sinema tarihinden bir hikâye. Haftada bir e-posta, istediğin an tek tıkla ayrılabilirsin.</p></div></section>'''
 (OUT / "bulten.html").write_text(page("Bülten", bulten, 0), encoding="utf-8")
 
+tesekkur = '''<section class="page-head dots"><div class="wrap"><span class="label">Bülten</span><h1>Neredeyse tamam!</h1>
+<p>E-postana bir onay bağlantısı gönderdik. Ona tıkladığında aboneliğin başlıyor, ilk bülten haftaya kutunda. Gelen kutunda göremezsen gereksiz klasörüne de bir bak.</p>
+<p style="margin-top:26px"><a class="btn solid" href="index.html">Ana sayfaya dön</a></p></div></section>'''
+(OUT / "tesekkurler.html").write_text(page("Teşekkürler", tesekkur, 0, band=False), encoding="utf-8")
+
 print(f"{len(posts)} yazı, {len(days)} tarihte bugün notu → {OUT}")
