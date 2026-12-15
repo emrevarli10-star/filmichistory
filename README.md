@@ -5,6 +5,7 @@ Biraz sinema, biraz tarih. filmichistory blogunun ve bülten sayfalarının kayn
 ## Nasıl çalışır
 
 - `content/posts/` içindeki her `.md` dosyası bir yazı. Üstteki `---` bloğunda başlık, tarih, kategori, kapak görseli ve kısa özet var.
+- Bir yazının üst bloğunda `draft: true` varsa yazı yayına girmez. Onaylanınca bu satır silinir.
 - `content/tarihte-bugun.json` kısa "Tarihte bugün" notları.
 - `static/` stil dosyası ve görseller.
 - `site.json` site adı, kategoriler, Kit form numarası ve alan adı.

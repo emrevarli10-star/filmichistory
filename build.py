@@ -48,7 +48,7 @@ def visible(d):
 
 # ---------- içerik ----------
 posts = [p for p in (parse_md(f) for f in sorted((ROOT / "content/posts").glob("*.md")))
-         if visible(p["date"])]
+         if visible(p["date"]) and p.get("draft", "").lower() != "true"]
 posts.sort(key=lambda p: p["date"], reverse=True)
 
 days = json.loads((ROOT / "content/tarihte-bugun.json").read_text(encoding="utf-8"))
