@@ -1,0 +1,34 @@
+{
+  "name": "filmichistory",
+  "description": "Biraz sinema, biraz tarih. Sinema tarihinden hikâyeler, tarihte bugün notları ve haftalık sinema bülteni.",
+  "about": "filmichistory, sinema tarihinin unutulmaya yüz tutmuş hikâyelerini, perde arkasındaki tuhaf ayrıntıları ve sinema dünyasının haftalık gündemini anlatan bir blog ve bülten. Instagram'da başladı, burada büyüyor.",
+  "instagram": "https://www.instagram.com/filmichistory/",
+  "domain": "",
+  "kit_form_id": "10338420",
+  "categories": [
+    {
+      "slug": "sinema-tarihi",
+      "name": "Sinema Tarihi",
+      "intro": "Sinemanın kurallarının, filmlerinin ve insanlarının arkasındaki hikâyeler.",
+      "empty": "Bu kategoride henüz yazı yok."
+    },
+    {
+      "slug": "tarihte-bugun",
+      "name": "Tarihte Bugün",
+      "intro": "Sinema tarihinde bugün ne oldu? Her gün kısa bir not.",
+      "empty": "Henüz not yok."
+    },
+    {
+      "slug": "haftanin-haberleri",
+      "name": "Haftanın Haberleri",
+      "intro": "Sinema dünyasından haftanın öne çıkanları. Bültenin arşivi burada.",
+      "empty": "İlk haftalık derleme yakında burada."
+    },
+    {
+      "slug": "unutulan-filmler",
+      "name": "Unutulan Filmler",
+      "intro": "Gözden kaçmış filmler, unutulmuş yapımlar ve adı az anılan insanlar.",
+      "empty": "İlk yazı hazırlanıyor."
+    }
+  ]
+}
